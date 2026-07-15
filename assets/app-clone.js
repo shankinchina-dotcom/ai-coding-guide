@@ -1,5 +1,5 @@
 /**
- * app-clone.js — static clone runtime for the "AI 编程指南" (shankluo) site.
+ * app-clone.js — static clone runtime for the "AI 编程指南" (四夕) site.
  * Preserves the original SPA behaviours and adds: code copy, focus mode,
  * mobile TOC toggle and a working search modal.  Vanilla JS, no build step.
  */
