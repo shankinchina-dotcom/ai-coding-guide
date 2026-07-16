@@ -43,6 +43,11 @@
       '.VPDocOutlineItem a.active, a.outline-link.active {',
       '  color: var(--vp-c-brand-1, #ff2442); font-weight: 600;',
       '}',
+      /* Nested (h3) outline items get a subtle indent + guide line. */
+      '.VPDocOutlineItem.nested {',
+      '  margin: 4px 0 4px 10px; padding-left: 10px;',
+      '  border-left: 1px solid var(--vp-c-divider, #e2e8f0);',
+      '}',
       '@media (min-width: 960px) { .vp-clone-backdrop { display: none !important; } }',
 
       /* ---- Focus reading mode ---- */
@@ -275,6 +280,111 @@
   }
 
   /* ----------------------------------------------------------------------
+   * 3b. Rebuild outline (TOC) from the live page headings.
+   *     The static clone ships a hard-coded outline copied from the Claude
+   *     Code page; merged-in sections (e.g. 蓝皮书) therefore show the WRONG
+   *     directory.  We regenerate it from the actual <h2>/<h3> of the current
+   *     page so every section gets a correct, clickable outline.
+   * -------------------------------------------------------------------- */
+  function slugify(text) {
+    return String(text || '')
+      .trim()
+      .replace(/\s+/g, '-')                       /* whitespace -> dash */
+      .replace(/[^\w一-鿿-]/g, '')           /* keep word chars, CJK, dash */
+      .replace(/-+/g, '-')                        /* collapse repeated dashes */
+      .replace(/^-+|-+$/g, '');                   /* trim leading/trailing dash */
+  }
+  function cleanHeadingText(text) {
+    return String(text || '')
+      .replace(/[​\u200b\u200c\u200d\ufeff]/g, '') /* drop zero-width chars */
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+  function makeUniqueId(base, used) {
+    base = base || 'section';
+    var id = base;
+    var n = 2;
+    while (used[id]) { id = base + '-' + n; n++; }
+    return id;
+  }
+  function rebuildOutline() {
+    var aside = document.querySelector('.VPDocAsideOutline');
+    if (!aside) return;
+    /* Resolve the content container.  Prefer .vp-doc (the real article body);
+     * .VPDoc .content also exists but also matches the aside's inner .content
+     * wrapper (which only holds the outline), so it must NOT come first. */
+    var doc = document.querySelector('.vp-doc') ||
+      document.querySelector('.VPDoc .content') ||
+      document.querySelector('.content .doc-content');
+    if (!doc) return;
+
+    var headings = Array.prototype.slice.call(doc.querySelectorAll('h2, h3'));
+    var root = aside.querySelector('ul.VPDocOutlineItem.root') ||
+      aside.querySelector('.content > ul') ||
+      aside.querySelector('ul');
+    /* No headings -> clear any stale (wrong) outline list. */
+    if (!headings.length) {
+      if (root) root.innerHTML = '';
+      return;
+    }
+    if (!root) {
+      var content = aside.querySelector('.content') || aside;
+      root = document.createElement('ul');
+      root.className = 'VPDocOutlineItem root';
+      content.appendChild(root);
+    }
+
+    /* Ensure each heading has a unique id (generate slug when missing). */
+    var usedIds = {};
+    headings.forEach(function (h) {
+      var id = h.id || slugify(h.textContent);
+      if (!id || usedIds[id]) id = makeUniqueId(id || 'section', usedIds);
+      usedIds[id] = true;
+      if (h.id !== id) {
+        h.id = id;
+        h.setAttribute('tabindex', '-1');
+      }
+    });
+
+    /* Group h3 under the nearest preceding h2 (standard VitePress outline). */
+    var groups = [];
+    var current = null;
+    headings.forEach(function (h) {
+      var item = { id: h.id, text: cleanHeadingText(h.textContent) };
+      if (h.tagName.toLowerCase() === 'h2') {
+        current = { title: item, children: [] };
+        groups.push(current);
+      } else {
+        if (!current) { current = { title: null, children: [] }; groups.push(current); }
+        current.children.push(item);
+      }
+    });
+
+    function liHtml(item) {
+      return '<li><a class="outline-link" href="#' + item.id + '">' +
+        '<span class="outline-text">' + escapeHtml(item.text) + '</span></a></li>';
+    }
+
+    var html = '';
+    groups.forEach(function (g) {
+      if (!g.title) {
+        g.children.forEach(function (c) { html += liHtml(c); });
+        return;
+      }
+      html += '<li>';
+      html += '<a class="outline-link" href="#' + g.title.id + '">' +
+        '<span class="outline-text">' + escapeHtml(g.title.text) + '</span></a>';
+      if (g.children.length) {
+        html += '<ul class="VPDocOutlineItem nested">';
+        g.children.forEach(function (c) { html += liHtml(c); });
+        html += '</ul>';
+      }
+      html += '</li>';
+    });
+    root.innerHTML = html;
+  }
+
+  /* ----------------------------------------------------------------------
    * 5. Code copy button
    * -------------------------------------------------------------------- */
   function initCopyButtons() {
@@ -485,6 +595,7 @@
     initThemeToggle();
     initMobileSidebar();
     initSidebarGroups();
+    rebuildOutline();
     initOutlineHighlight();
     initCopyButtons();
     initFocusMode();
