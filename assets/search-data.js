@@ -2534,7 +2534,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第一篇 使用手册：先把 WorkBuddy 用起来 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第一篇 使用手册：先把 WorkBuddy 用起来/",
+  "url": "/bluebook/第一篇 使用手册：先把 WorkBuddy 用起来.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2546,7 +2546,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 1 章 初识 WorkBuddy · 四夕 实战蓝皮书",
-  "url": "/bluebook/第一篇 使用手册：先把 WorkBuddy 用起来/第 1 章 初识 WorkBuddy/",
+  "url": "/bluebook/第 1 章 初识 WorkBuddy.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2558,7 +2558,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 10 章 WorkBuddy 自动化任务 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第一篇 使用手册：先把 WorkBuddy 用起来/第 10 章 WorkBuddy 自动化任务/",
+  "url": "/bluebook/第 10 章 WorkBuddy 自动化任务.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2570,7 +2570,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 2 章 WorkBuddy的下载、安装、登录与更新 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第一篇 使用手册：先把 WorkBuddy 用起来/第 2 章 WorkBuddy的下载、安装、登录与更新/",
+  "url": "/bluebook/第 2 章 WorkBuddy的下载、安装、登录与更新.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2582,7 +2582,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 3 章 WorkBuddy 的主界面、任务与工作区 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第一篇 使用手册：先把 WorkBuddy 用起来/第 3 章 WorkBuddy 的主界面、任务与工作区/",
+  "url": "/bluebook/第 3 章 WorkBuddy 的主界面、任务与工作区.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2594,7 +2594,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 4 章 快速完成第一个 WorkBuddy 任务 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第一篇 使用手册：先把 WorkBuddy 用起来/第 4 章 快速完成第一个 WorkBuddy 任务/",
+  "url": "/bluebook/第 4 章 快速完成第一个 WorkBuddy 任务.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2606,7 +2606,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 5 章 WorkBuddy加载一个真正用得上的 Skill · 四夕 实战蓝皮书",
-  "url": "/bluebook/第一篇 使用手册：先把 WorkBuddy 用起来/第 5 章 WorkBuddy加载一个真正用得上的 Skill/",
+  "url": "/bluebook/第 5 章 WorkBuddy加载一个真正用得上的 Skill.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2618,7 +2618,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 6 章 WorkBuddy的专家和专家团 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第一篇 使用手册：先把 WorkBuddy 用起来/第 6 章 WorkBuddy的专家和专家团/",
+  "url": "/bluebook/第 6 章 WorkBuddy的专家和专家团.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2630,7 +2630,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 7 章 WorkBuddy 使用连接器 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第一篇 使用手册：先把 WorkBuddy 用起来/第 7 章 WorkBuddy 使用连接器/",
+  "url": "/bluebook/第 7 章 WorkBuddy 使用连接器.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2642,7 +2642,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 8 章 WorkBuddy 接入小程序与 IM 助理 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第一篇 使用手册：先把 WorkBuddy 用起来/第 8 章 WorkBuddy 接入小程序与 IM 助理/",
+  "url": "/bluebook/第 8 章 WorkBuddy 接入小程序与 IM 助理.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2654,7 +2654,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 9 章 如何接入外部 API · 四夕 实战蓝皮书",
-  "url": "/bluebook/第一篇 使用手册：先把 WorkBuddy 用起来/第 9 章 如何接入外部 API/",
+  "url": "/bluebook/第 9 章 如何接入外部 API.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2666,7 +2666,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "课外阅读：一章看懂 AI 工作系统 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第一篇 使用手册：先把 WorkBuddy 用起来/课外阅读：一章看懂 AI 工作系统/",
+  "url": "/bluebook/课外阅读：一章看懂 AI 工作系统.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2678,7 +2678,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第三篇 进阶篇：把案例变成自己的工作系统 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第三篇 进阶篇：把案例变成自己的工作系统/",
+  "url": "/bluebook/第三篇 进阶篇：把案例变成自己的工作系统.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2690,7 +2690,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 22 章 打造skill：将书和视频蒸馏为可执行 Skill · 四夕 实战蓝皮书",
-  "url": "/bluebook/第三篇 进阶篇：把案例变成自己的工作系统/第 22 章 打造skill：将书和视频蒸馏为可执行 Skill/",
+  "url": "/bluebook/第 22 章 打造skill：将书和视频蒸馏为可执行 Skill.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2702,7 +2702,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 23 章 其他用法补充：WorkBuddy 实操案例集 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第三篇 进阶篇：把案例变成自己的工作系统/第 23 章 其他用法补充：WorkBuddy 实操案例集/",
+  "url": "/bluebook/第 23 章 其他用法补充：WorkBuddy 实操案例集.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2714,7 +2714,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 24 章 如何进行多 Agent 系统设计 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第三篇 进阶篇：把案例变成自己的工作系统/第 24 章 如何进行多 Agent 系统设计/",
+  "url": "/bluebook/第 24 章 如何进行多 Agent 系统设计.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2726,7 +2726,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 25 章 自动化工作流的可靠性 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第三篇 进阶篇：把案例变成自己的工作系统/第 25 章 自动化工作流的可靠性/",
+  "url": "/bluebook/第 25 章 自动化工作流的可靠性.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2738,7 +2738,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第二篇 案例篇：从一项任务到一支 AI 团队 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/",
+  "url": "/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2750,7 +2750,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 11 章 办公三件套：Word、Excel、PPT · 四夕 实战蓝皮书",
-  "url": "/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/第 11 章 办公三件套：Word、Excel、PPT/",
+  "url": "/bluebook/第 11 章 办公三件套：Word、Excel、PPT.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2762,7 +2762,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 12 章 从整理桌面文件这些小事做起 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/第 12 章 从整理桌面文件这些小事做起/",
+  "url": "/bluebook/第 12 章 从整理桌面文件这些小事做起.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2774,7 +2774,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 13 章 远程控制你的电脑，不用发愁不在电脑前 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/第 13 章 远程控制你的电脑，不用发愁不在电脑前/",
+  "url": "/bluebook/第 13 章 远程控制你的电脑，不用发愁不在电脑前.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2786,7 +2786,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 14 章 生活助手的价值，是减少琐碎 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/第 14 章 生活助手的价值，是减少琐碎/",
+  "url": "/bluebook/第 14 章 生活助手的价值，是减少琐碎.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2798,7 +2798,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 15 章 资讯整合：把信息流变成每日通知 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/第 15 章 资讯整合：把信息流变成每日通知/",
+  "url": "/bluebook/第 15 章 资讯整合：把信息流变成每日通知.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2810,7 +2810,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 16 章 收藏不是知识管理，能再次用起来才是 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/第 16 章 收藏不是知识管理，能再次用起来才是/",
+  "url": "/bluebook/第 16 章 收藏不是知识管理，能再次用起来才是.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2822,7 +2822,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 17 章 会议结束不是终点，工作才刚刚开始 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/第 17 章 会议结束不是终点，工作才刚刚开始/",
+  "url": "/bluebook/第 17 章 会议结束不是终点，工作才刚刚开始.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2834,7 +2834,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 18 章 把投资分析变成你的日常 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/第 18 章 把投资分析变成你的日常/",
+  "url": "/bluebook/第 18 章 把投资分析变成你的日常.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2846,7 +2846,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 19 章 一句话召唤 AI 视频团队 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/第 19 章 一句话召唤 AI 视频团队/",
+  "url": "/bluebook/第 19 章 一句话召唤 AI 视频团队.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2858,7 +2858,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 20 章 自媒体不只是靠努力，而是一条增长闭环 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/第 20 章 自媒体不只是靠努力，而是一条增长闭环/",
+  "url": "/bluebook/第 20 章 自媒体不只是靠努力，而是一条增长闭环.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2870,7 +2870,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 21 章 WorkBuddy也能做GEO专家 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/第 21 章 WorkBuddy也能做GEO专家/",
+  "url": "/bluebook/第 21 章 WorkBuddy也能做GEO专家.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2882,7 +2882,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第四篇 岗位与行业落地 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第四篇 岗位与行业落地/",
+  "url": "/bluebook/第四篇 岗位与行业落地.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2894,7 +2894,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 26 章 岗位路线图：不同岗位如何把 WorkBuddy 用深 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第四篇 岗位与行业落地/第 26 章 岗位路线图：不同岗位如何把 WorkBuddy 用深/",
+  "url": "/bluebook/第 26 章 岗位路线图：不同岗位如何把 WorkBuddy 用深.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2906,7 +2906,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "第 27 章 行业路线图：从通用能力到行业工作流 · 四夕 实战蓝皮书",
-  "url": "/bluebook/第四篇 岗位与行业落地/第 27 章 行业路线图：从通用能力到行业工作流/",
+  "url": "/bluebook/第 27 章 行业路线图：从通用能力到行业工作流.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2918,7 +2918,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "附录 · 四夕 实战蓝皮书",
-  "url": "/bluebook/附录/",
+  "url": "/bluebook/附录.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2930,7 +2930,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "附录 A 常用指令模板 · 四夕 实战蓝皮书",
-  "url": "/bluebook/附录/附录 A 常用指令模板/",
+  "url": "/bluebook/附录 A 常用指令模板.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
@@ -2942,7 +2942,7 @@ window.__SEARCH_INDEX__ = [
  },
  {
   "title": "附录 B 场景速查表 · 四夕 实战蓝皮书",
-  "url": "/bluebook/附录/附录 B 场景速查表/",
+  "url": "/bluebook/附录 B 场景速查表.html",
   "headings": [
    "第一篇·使用手册",
    "第二篇·实战案例",
