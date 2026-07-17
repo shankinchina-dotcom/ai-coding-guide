@@ -588,6 +588,29 @@
   }
 
   /* ----------------------------------------------------------------------
+   * Scroll reveal for the home page (.hh-reveal starts opacity:0 and needs
+   * the .in class; the original SPA added it via Vue, the clone never did,
+   * leaving the entire lower home page invisible).
+   * -------------------------------------------------------------------- */
+  function initReveal() {
+    var els = document.querySelectorAll('.hh-reveal');
+    if (!els.length) return;
+    if (!('IntersectionObserver' in window)) {
+      els.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    els.forEach(function (el) { io.observe(el); });
+  }
+
+  /* ----------------------------------------------------------------------
    * Bootstrap
    * -------------------------------------------------------------------- */
   onReady(function () {
@@ -602,5 +625,6 @@
     initMobileToc();
     initSearch();
     initReadingProgress();
+    initReveal();
   });
 })();
