@@ -555,9 +555,29 @@
       overlay.classList.add('is-open');
       input.value = '';
       setTimeout(function () { input.focus(); }, 30);
+      loadSearchIndex().then(function () {
+        if (overlay.classList.contains('is-open')) render(filter(input.value));
+      });
     }
     function closeSearch() { overlay.classList.remove('is-open'); }
     window.__openSearch = openSearch;
+  }
+  /* search-data.js 不进任何页面 <script>，首次打开搜索时按当前页深度动态注入。
+   * 基址从页面已有的 style.css 链接推（首页 assets/、章节页 ../assets/）。 */
+  var __searchIndexPromise = null;
+  function loadSearchIndex() {
+    if (window.__SEARCH_INDEX__) return Promise.resolve();
+    if (__searchIndexPromise) return __searchIndexPromise;
+    var base = '';
+    var css = document.querySelector('link[href*="assets/style.css"]');
+    if (css) base = (css.getAttribute('href') || '').split('assets/style.css')[0];
+    __searchIndexPromise = new Promise(function (resolve) {
+      var s = document.createElement('script');
+      s.src = base + 'assets/search-data.js?v=20260719';
+      s.onload = s.onerror = function () { resolve(); };
+      document.head.appendChild(s);
+    });
+    return __searchIndexPromise;
   }
   function isTyping(el) {
     if (!el) return false;
