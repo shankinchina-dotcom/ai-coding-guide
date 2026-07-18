@@ -428,20 +428,33 @@
    * -------------------------------------------------------------------- */
   function initFocusMode() {
     var appearance = document.querySelector('.VPNavBarAppearance');
-    if (!appearance) return;
-    var btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'VPFocusMode';
-    btn.setAttribute('role', 'switch');
-    btn.setAttribute('aria-checked', 'false');
-    btn.setAttribute('aria-label', '专注阅读模式');
-    btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>';
-    appearance.parentNode.insertBefore(btn, appearance);
-    btn.addEventListener('click', function () {
-      var on = document.documentElement.classList.toggle('is-focus');
-      btn.setAttribute('aria-checked', on ? 'true' : 'false');
-      btn.setAttribute('aria-label', on ? '退出专注阅读' : '专注阅读模式');
-    });
+    var rt = document.querySelector('.reading-toggle');
+    if (!appearance && !rt) return;
+    var btn = null;
+    if (appearance) {
+      btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'VPFocusMode';
+      btn.setAttribute('role', 'switch');
+      btn.setAttribute('aria-checked', 'false');
+      btn.setAttribute('aria-label', '专注阅读模式');
+      btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>';
+      appearance.parentNode.insertBefore(btn, appearance);
+    }
+    function setFocus(on) {
+      document.documentElement.classList.toggle('is-focus', on);
+      if (btn) {
+        btn.setAttribute('aria-checked', on ? 'true' : 'false');
+        btn.setAttribute('aria-label', on ? '退出专注阅读' : '专注阅读模式');
+      }
+      if (rt) {
+        rt.classList.toggle('active', on);
+        rt.textContent = on ? '⊞ 退出专注' : '⊟ 专注阅读';
+      }
+    }
+    function flip() { setFocus(!document.documentElement.classList.contains('is-focus')); }
+    if (btn) btn.addEventListener('click', flip);
+    if (rt) rt.addEventListener('click', flip);
   }
 
   /* ----------------------------------------------------------------------
