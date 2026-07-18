@@ -8,3 +8,18 @@
 .no-transition.group + .no-transition.group {
   margin-top: 16px;
 }
+/* source-block: 内容出处与致谢（置于 contribute-block 正上方） */
+.source-block{margin:56px 0 0;padding:18px 22px;background:var(--ctp-mantle);border:1px dashed var(--ctp-surface0);border-radius:8px;color:var(--ctp-subtext1);font-family:var(--vp-font-family-mono)}
+.source-block + .contribute-block[data-v-d483f4fa]{margin-top:20px}
+.sb-cmd{font-size:12.5px;line-height:1;margin-bottom:10px;letter-spacing:.02em}
+.sb-prompt{color:var(--brand-green);margin-right:8px}
+.sb-text{color:var(--ctp-text);margin-right:8px}
+.sb-flag{color:var(--ctp-subtext0)}
+.sb-body{font-size:12.5px;line-height:1.7;margin:0 0 12px}
+.sb-body a{color:var(--brand-green);text-decoration:none}
+.sb-body a:hover{text-decoration:underline}
+.sb-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.sb-btn{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border:1px solid var(--ctp-surface0);border-radius:5px;color:var(--ctp-subtext1);font-size:11.5px;line-height:1.4;text-decoration:none!important;transition:border-color .18s ease,color .18s ease}
+.sb-btn:hover{border-color:var(--brand-green);color:var(--brand-green)}
+.sb-thanks{font-size:11.5px;color:var(--ctp-subtext0)}
+@media (max-width: 767px){.source-block{margin:40px 0 0;padding:14px 16px}}
